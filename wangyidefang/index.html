@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>王姨的方草地首页_王姨的方草地新手玩法_王姨的方草地社群攻略</title>
+<meta name="description" content="王姨的方草地官方网站，提供王姨的方草地玩法指南、新手入口、社群活动与常见问题答疑，欢迎草友加入方草地的温暖社区。">
+<meta name="keywords" content="王姨的方草地,王姨的方草地首页,王姨的方草地攻略,方草地社群">
+<link rel="canonical" href="https://www.wangyifangcaodi.example/">
+<meta property="og:title" content="王姨的方草地首页">
+<meta property="og:description" content="王姨的方草地官方网站，玩法指南、新手入口与草友社群一站汇集。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "王姨的方草地",
+  "alternateName": "王姨的方草地首页",
+  "url": "https://www.wangyifangcaodi.example/",
+  "description": "王姨的方草地官方网站，提供玩法指南、新手入口、社群活动与常见问题答疑。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "王姨的方草地",
+    "url": "https://www.wangyifangcaodi.example/"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1f2a24;
+  --ink-soft:#4b5b52;
+  --green:#1f6b4a;
+  --green-deep:#12442f;
+  --green-light:#e6f2ec;
+  --lime:#c6e06a;
+  --amber:#e8a13a;
+  --paper:#f7faf6;
+  --line:#d5e2d9;
+  --white:#ffffff;
+  --shadow:0 8px 24px rgba(18,68,47,.09);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--green-deep);text-decoration:none;}
+a:hover{color:var(--green);}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--lime);color:var(--green-deep);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h1{font-size:clamp(28px,5vw,48px);}
+h2{font-size:clamp(22px,3vw,32px);}
+h3{font-size:clamp(17px,1.6vw,21px);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,250,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.25rem;font-weight:800;color:var(--green-deep);display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:.75rem;height:.75rem;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(198,224,106,.3);}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav-links a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);transition:.25s;
+}
+.nav-links a:hover{background:var(--green-light);color:var(--green-deep);}
+.nav-links a.active{background:var(--green);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--green-deep);
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(198,224,106,.42),transparent 46%),
+    radial-gradient(circle at 8% 92%,rgba(31,107,74,.16),transparent 52%),
+    linear-gradient(160deg,#f3f8f1 0%,#e9f4ec 60%,#f7faf6 100%);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.85rem;font-weight:700;
+  color:var(--green-deep);background:var(--green-light);border-radius:999px;padding:.3rem .85rem;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(15px,1.35vw,18px);color:var(--ink-soft);max-width:44ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--green);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--green-deep);transform:translateY(-2px);}
+.btn-ghost{background:var(--white);color:var(--green-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--green);background:var(--green-light);}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:0 20px 46px rgba(18,68,47,.16);
+  border:6px solid #fff;
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--green-deep);line-height:1.2;}
+.hero-stats span{font-size:.84rem;color:var(--ink-soft);}
+
+/* Section 通用 */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.section-head{max-width:66ch;margin-bottom:clamp(1.4rem,3vw,2.4rem);}
+.section-head .eyebrow{
+  font-size:.82rem;font-weight:700;letter-spacing:.14em;color:var(--green);text-transform:uppercase;
+}
+.section-head p{color:var(--ink-soft);}
+.bg-white{background:var(--white);}
+.bg-green-deep{background:linear-gradient(150deg,var(--green-deep),#1a5c40 60%,#1f6b4a);color:#eaf5ee;}
+.bg-green-deep h2,.bg-green-deep h3{color:#fff;}
+.bg-green-deep p{color:#cfe5d8;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.1rem,2vw,1.6rem);transition:.3s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd7c6;}
+.card .tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--green-deep);
+  background:var(--green-light);border-radius:999px;padding:.15rem .65rem;margin-bottom:.7rem;
+}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:.8rem;}
+.card .meta{font-size:.8rem;color:#7d8c85;margin-top:auto;}
+
+/* 图片卡 */
+.figure-card{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;transition:.3s;}
+.figure-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.figure-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.figure-card .cap{padding:1rem 1.1rem;}
+.figure-card .cap h3{font-size:1.05rem;margin-bottom:.3rem;}
+.figure-card .cap p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);padding-left:1.4rem;}
+.timeline li{position:relative;padding-bottom:1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.95rem;top:.5rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--green);box-shadow:0 0 0 4px var(--green-light);
+}
+.timeline h3{font-size:1.02rem;margin-bottom:.25rem;}
+.timeline .when{font-size:.8rem;color:var(--green);font-weight:700;}
+.timeline p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;font-weight:700;
+  color:var(--green-deep);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--green-light);}
+.faq-q .arrow{transition:.3s;font-size:.9rem;color:var(--green);}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+.faq-a p{font-size:.94rem;color:var(--ink-soft);margin:0;}
+
+/* 搜索筛选 */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.4rem .5rem .4rem 1rem;flex:1 1 260px;min-width:200px;
+}
+.search-box input{border:0;outline:0;font-family:inherit;font-size:.95rem;flex:1;background:transparent;color:var(--ink);}
+.search-box button{
+  border:0;background:var(--green);color:#fff;border-radius:999px;padding:.45rem 1rem;font-family:inherit;
+  font-weight:700;cursor:pointer;font-size:.88rem;
+}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;font-size:.86rem;
+  cursor:pointer;font-family:inherit;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--green);color:var(--green-deep);}
+.chip.active{background:var(--green);border-color:var(--green);color:#fff;}
+.empty-note{display:none;color:var(--ink-soft);font-size:.92rem;padding:.8rem 0;}
+.empty-note.show{display:block;}
+
+/* 互动按钮 */
+.interact{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.9rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.35rem .8rem;font-size:.84rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);
+  transition:.2s;
+}
+.icon-btn:hover{border-color:var(--green);color:var(--green-deep);}
+.icon-btn.liked{background:#ffeef0;border-color:#f3b6c0;color:#b8324a;}
+.icon-btn.saved{background:var(--green-light);border-color:#a9cdb9;color:var(--green-deep);}
+
+/* 签名 / CTA */
+.cta-band{
+  background:linear-gradient(135deg,var(--green-deep),#1f6b4a);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem;}
+.cta-band p{color:#cfe5d8;margin-bottom:0;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 180px;border:0;border-radius:999px;padding:.75rem 1.1rem;font-family:inherit;font-size:.95rem;outline:0;
+}
+.cta-form .btn-primary{background:var(--lime);color:var(--green-deep);}
+.cta-form .btn-primary:hover{background:#d8ee83;}
+
+/* 页脚 */
+.site-footer{background:#12301f;color:#c3d8cb;padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.92rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:.4rem;}
+.site-footer a{color:#c3d8cb;}
+.site-footer a:hover{color:var(--lime);}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#9fb9a8;
+}
+
+/* Toast & 弹窗 & 返回顶部 */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);opacity:0;pointer-events:none;
+  background:var(--green-deep);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  transition:.3s;z-index:200;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--green-deep);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--green-light);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,48,31,.55);display:none;align-items:center;justify-content:center;
+  z-index:300;padding:1.2rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:20px;padding:1.6rem;width:min(560px,92vw);max-height:86vh;overflow:auto;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.modal h3{margin-bottom:.6rem;}
+.modal .close{
+  float:right;border:0;background:none;font-size:1.3rem;cursor:pointer;color:var(--ink-soft);line-height:1;
+}
+.field{margin-bottom:1rem;}
+.field label{display:block;font-size:.86rem;font-weight:700;margin-bottom:.3rem;color:var(--green-deep);}
+.field input,.field textarea,.field select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.94rem;
+  outline:0;color:var(--ink);background:#fbfdfb;
+}
+.field textarea{min-height:96px;resize:vertical;}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(31,107,74,.12);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;padding:.6rem 4vw 1rem;gap:.2rem;
+    box-shadow:0 12px 24px rgba(18,48,31,.12);
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{border-radius:10px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .timeline{padding-left:1.1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>王姨的方草地</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单 ☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="active">关于方草地</a></li>
+        <li><a href="#play">玩法指南</a></li>
+        <li><a href="#scenes">四季草景</a></li>
+        <li><a href="#community">草友社群</a></li>
+        <li><a href="#news">草讯速递</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">王姨的方草地 · 官方网站</span>
+        <h1 id="hero-title">王姨的方草地，把一块方方的草地种成四季好时光</h1>
+        <p class="lead">王姨的方草地是一个面向城市邻里与户外爱好者的草地社区品牌。从一平方米的阳台方草格，到社区共享的方草坪，我们提供可落地的草地玩法、季节养护知识和真实的草友活动，让每个人都能在王姨的方草地里找到属于自己的那一小块绿。</p>
+        <div class="hero-actions">
+          <a href="#join" class="btn btn-primary">立即加入方草地</a>
+          <a href="#play" class="btn btn-ghost">先看玩法指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128+</b><span>城市方草地站点</span></div>
+          <div><b>4.6万</b><span>草友日常活跃</span></div>
+          <div><b>3200</b><span>场社区草地活动</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=70"
+             alt="王姨的方草地在清晨阳光下呈现方正轮廓的社区草坪" width="1200" height="800" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="bg-white" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About</span>
+        <h2 id="about-title">王姨的方草地是什么</h2>
+        <p>王姨的方草地起源于社区里一块被人踩实的荒角绿地。王姨用最朴素的办法——把草重新种回去，把边线修剪成规整的方框，再邀邻居一起照看。方草地由此成为社区公共空间的固定栏目，也成为品牌名。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">理念</span>
+          <h3>一平米也能成片</h3>
+          <p>王姨的方草地坚持小尺度优先。哪怕只有一平方米的阳台或门前空隙，只要边界清晰、养护可持续，就是一块合格的方草地。我们把复杂园艺拆解为可重复的动作。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方法</span>
+          <h3>看得见的四季</h3>
+          <p>方草地的边界不是装饰，而是养护刻度。春季补播、夏季控草、秋季夯土、冬季护根，每个季节都有明确的动作清单与验收标准，草友照着做就能看见变化。</p>
+        </article>
+        <article class="card">
+          <span class="tag">社区</span>
+          <h3>邻里共同维护</h3>
+          <p>每块方草地归属一位主理人与若干共养人。主理人负责节奏，共养人负责日常，草友社群负责答疑。王姨的方草地不鼓励单人独养，鼓励认识隔壁。</p>
+        </article>
+        <article class="card">
+          <span class="tag">安全</span>
+          <h3>低维护低干扰</h3>
+          <p>优先选择耐踏、耐旱、低修剪的地被草种，减少喷药与水耗。方草地的修剪以手工与轻量工具为主，避免噪音与扬尘，适合紧邻住宅的小尺度绿地。</p>
+        </article>
+        <article class="card">
+          <span class="tag">开放</span>
+          <h3>知识全部公开</h3>
+          <p>王姨的方草地的新手玩法、季节作息表、常见病害图鉴全部免费公开。社群里的经验在整理后回到首页，新草友不必从零试错。</p>
+        </article>
+        <article class="card">
+          <span class="tag">地域</span>
+          <h3>从街角走向全国</h3>
+          <p>目前王姨的方草地在多个城市设有常驻站点与联络人，北方站点侧重耐寒草种与防风边界，南方站点侧重排水与梅雨季防霉处理。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="play" aria-labelledby="play-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="play-title">王姨的方草地新手玩法指南</h2>
+        <p>刚接触方草地，最常见的困惑是“从哪里开始”。下面四步是王姨的方草地最稳妥的入门路径，按顺序做，通常在六周内就能拥有一块可辨认的方形草格。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="when">第 1 周 · 选址与定边</span>
+          <h3>先定边界，再谈草种</h3>
+          <p>用木条、石条或回收砖在地面画出边长 1—2 米的方框，方框四角必须闭合。边界决定了后期的排水坡向与修剪路径，这一步不要省。王姨的方草地建议把方框长边正对日常视线，方便观察草情变化。</p>
+        </li>
+        <li>
+          <span class="when">第 2—3 周 · 松土与铺底</span>
+          <h3>让根系有落脚的地方</h3>
+          <p>清除硬结土层与石块，拌入腐熟堆肥，铺平后静置两三天。若土壤黏性偏重，可掺入三成粗砂改善透水。王姨的方草地提醒：铺底完成后先浇一次透水，观察是否有积水点，再决定是否做微坡。</p>
+        </li>
+        <li>
+          <span class="when">第 4 周 · 播撒与压实</span>
+          <h3>薄覆土，轻滚压</h3>
+          <p>按包装建议量均匀播撒草籽，覆上不超过半厘米的细土，再用平板轻压一遍。前十天保持表面微湿，出苗后逐步减少频次、增加单次水量，引导根系向下生长。</p>
+        </li>
+        <li>
+          <span class="when">第 5—6 周 · 修剪与建档</span>
+          <h3>第一次修剪决定形态</h3>
+          <p>草高超过八厘米时进行第一次修剪，沿方框边缘理出清晰轮廓。王姨的方草地建议给这块草地建档：记下播种日期、草种、浇灌频次与首次修剪高度，后期所有判断都以这份记录为依据。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="scenes" class="bg-white" aria-labelledby="scenes-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Scenes</span>
+        <h2 id="scenes-title">四季草景与场景化玩法</h2>
+        <p>王姨的方草地按季节编排场景，每个场景对应一个可上手的动作与共享内容，草友可以逐季打卡，把一年过成四种绿。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="figure-card">
+          <img src="https://images.unsplash.com/photo-1560717845-968823efbee1?auto=format&fit=crop&w=900&q=70"
+               alt="春季方草地上新芽密集萌发的近景特写" width="900" height="560" loading="lazy">
+          <div class="cap">
+            <h3>春季 · 补播打卡</h3>
+            <p>三到四月是补播窗口，王姨的方草地建议把冬季落叶清理干净后再播种，出苗率更高。</p>
+          </div>
+        </article>
+        <article class="figure-card">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=70"
+               alt="夏日傍晚社区方草地上铺开野餐垫的邻里聚会" width="900" height="560" loading="lazy">
+          <div class="cap">
+            <h3>夏季 · 傍晚纳凉</h3>
+            <p>七点后的方草地最凉爽。铺一块垫子，用不扬土的方式停留，是草友夏夜最常见的相处方式。</p>
+          </div>
+        </article>
+        <article class="figure-card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70"
+               alt="秋季修剪后的方草地边缘整齐清晰的俯视画面" width="900" height="560" loading="lazy">
+          <div class="cap">
+            <h3>秋季 · 修边与夯土</h3>
+            <p>秋末修边是王姨的方草地最看重的动作，边缘整齐，次年春天草势会明显更稳。</p>
+          </div>
+        </article>
+        <article class="figure-card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70"
+               alt="冬季覆盖护根材料防止霜冻的方形草地区域" width="900" height="560" loading="lazy">
+          <div class="cap">
+            <h3>冬季 · 护根覆土</h3>
+            <p>北方站点可在草面薄铺护根物，既保温又防风蚀，开春揭除即可恢复生长。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" class="bg-green-deep" aria-labelledby="community-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="community-title">草友社群：把方草地连成一片</h2>
+        <p>王姨的方草地社群按城市与养护水平分组，新草友进入后由主理人指派一位共养搭档。社群不只是聊天，更重要的是每个季度一次的线下联合养护日。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card" style="background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);color:#e6f2ec;">
+          <span class="tag" style="background:rgba(198,224,106,.22);color:#dff0a6;">入门组</span>
+          <h3 style="color:#fff;">新手互助群</h3>
+          <p style="color:#cfe5d8;">面向手养不足三个月的草友，每周二晚有线上答疑，重点解决出苗稀疏、边界不齐等基础问题。</p>
+        </article>
+        <article class="card" style="background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);color:#e6f2ec;">
+          <span class="tag" style="background:rgba(198,224,106,.22);color:#dff0a6;">进阶组</span>
+          <h3 style="color:#fff;">草种试验小组</h3>
+          <p style="color:#cfe5d8;">由主理人组成，负责不同气候带草种的对照试种，试种结果以季度报告形式回馈给全体草友。</p>
+        </article>
+        <article class="card" style="background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.16);color:#e6f2ec;">
+          <span class="tag" style="background:rgba(198,224,106,.22);color:#dff0a6;">公共组</span>
+          <h3 style="color:#fff;">社区共建队</h3>
+          <p style="color:#cfe5d8;">负责学校、老旧小区与社区花园的公共方草地改造，每块公共草地都有固定志愿者排班。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">News</span>
+        <h2 id="news-title">草讯速递与内容筛选</h2>
+        <p>这里汇总王姨的方草地近期的动态、草种观察与活动记录。输入关键词即可在前端即时筛选，标签可组合使用。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="newsSearch" style="position:absolute;left:-9999px;">搜索草讯</label>
+          <input id="newsSearch" type="search" placeholder="搜索草种、活动或城市…">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="活动">活动</button>
+          <button class="chip" data-tag="草种">草种</button>
+          <button class="chip" data-tag="城市">城市</button>
+          <button class="chip" data-tag="养护">养护</button>
+        </div>
+      </div>
+
+      <div class="grid grid-2" id="newsGrid">
+        <article class="card news-card" data-tag="活动" data-text="杭州 秋季联合养护日 方草地">
+          <span class="tag">活动</span>
+          <h3>杭州秋季联合养护日顺利结束</h3>
+          <p>本次养护日共有七十余位草友到场，完成十二块公共方草地的修边与夯土。王姨的方草地在现场同步发放了次年春季补播的草种包。</p>
+          <div class="meta">2026-11-21 · 杭州</div>
+          <div class="interact">
+            <button class="icon-btn like-btn" data-count="36">♡ 赞 <span>36</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn share-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="card news-card" data-tag="草种" data-text="耐寒草种 对照试种 北方站点">
+          <span class="tag">草种</span>
+          <h3>北方站点耐寒草种对照试种报告</h3>
+          <p>三个北方站点对四种耐寒地被草进行了为期十八个月的观察，越冬成活率差异明显，报告已整理成简表供草友下载参考。</p>
+          <div class="meta">2026-11-09 · 北方站点</div>
+          <div class="interact">
+            <button class="icon-btn like-btn" data-count="52">♡ 赞 <span>52</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn share-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="card news-card" data-tag="城市" data-text="成都 社区花园 方草地改造 共建">
+          <span class="tag">城市</span>
+          <h3>成都两个社区花园完成方草地改造</h3>
+          <p>改造保留了原有老槐树与石凳，只重铺方框边界与地被，居民反映夏季地面温度明显下降，傍晚纳凉的人更多了。</p>
+          <div class="meta">2026-10-28 · 成都</div>
+          <div class="interact">
+            <button class="icon-btn like-btn" data-count="41">♡ 赞 <span>41</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn share-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="card news-card" data-tag="养护" data-text="梅雨季 排水 防霉 南方 养护">
+          <span class="tag">养护</span>
+          <h3>南方梅雨季方草地排水处理要点</h3>
+          <p>连续降雨后草面容易出现板结与霉斑，王姨的方草地建议先做浅沟导流，再以轻耙破除表层结壳，避免频繁浇灌加重湿度。</p>
+          <div class="meta">2026-10-15 · 南方站点</div>
+          <div class="interact">
+            <button class="icon-btn like-btn" data-count="29">♡ 赞 <span>29</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn share-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="card news-card" data-tag="活动" data-text="亲子 草地课堂 周末 活动">
+          <span class="tag">活动</span>
+          <h3>周末草地课堂开放报名</h3>
+          <p>面向六岁以上儿童的草地课堂每场限二十人，内容包括辨认草种、测量土壤湿度与简单的边界测量，全程在家长陪同下完成。</p>
+          <div class="meta">2026-10-02 · 多城市同步</div>
+          <div class="interact">
+            <button class="icon-btn like-btn" data-count="33">♡ 赞 <span>33</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn share-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="card news-card" data-tag="草种" data-text="低维护 地被草 品种 推荐">
+          <span class="tag">草种</span>
+          <h3>低维护地被草品种推荐清单更新</h3>
+          <p>结合近一年草友回传的养护记录，清单新增两个耐踏品种，并下调了一种易感病害草种的推荐等级。</p>
+          <div class="meta">2026-09-18 · 团队整理</div>
+          <div class="interact">
+            <button class="icon-btn like-btn" data-count="47">♡ 赞 <span>47</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn share-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的草讯，换个关键词或标签再试试。</p>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-white" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>以下是新草友最常提出的问题，点击标题即可展开答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">阳台没有排水孔，能做方草地吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>可以，但需要做架空层。王姨的方草地推荐使用轻质种植箱，底部垫排水板与蓄水层，土层控制在八到十厘米。浇水时宁少勿多，观察底部是否有积水迹象，出现积水立即抽排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">方草地的边界一定要是正方形吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不一定，长方形、梯形同样适用。方草地的核心是边界清晰且闭合，便于修剪与养护分工。名称里的“方”指的是边界明确，而不是四条边必须等长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">出苗稀疏是什么原因？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>常见原因有三：覆土过厚、浇水频次过高导致表土板结、播种时草籽分布不均。建议覆土不超过半厘米，出苗前保持表面微湿即可，播后轻压一遍有助于种子与土壤贴合。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">公共方草地如何申请参与共建？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>先在草友社群登记所在社区信息，由城市联络人核实场地条件后安排一次现场勘查。勘查会确认土壤、排水与通行安全，通过后纳入年度共建排期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">王姨的方草地会收取费用吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>玩法指南、季节作息表与病害图鉴全部免费。社群活动与共建项目按实际材料成本分摊，公开账目，不设强制会员费。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title" style="padding-top:0;">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">加入王姨的方草地</h2>
+          <p>留下邮箱，我们会把新手玩法手册、当季养护清单与最近一场草地活动的报名信息发给你。不会频繁打扰，每季一封。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="joinEmail" style="position:absolute;left:-9999px;">邮箱</label>
+          <input id="joinEmail" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">提交</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>王姨的方草地</h3>
+        <p>让每一块被忽略的边角地，都重新长出整齐的绿。王姨的方草地专注小尺度草地的可持续养护与社区共建。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于方草地</a></li>
+          <li><a href="#play">玩法指南</a></li>
+          <li><a href="#scenes">四季草景</a></li>
+          <li><a href="#community">草友社群</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#news">草讯速递</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@wangyifangcaodi.example</li>
+          <li>合作：主理人招募进行中</li>
+          <li>服务时间：工作日 9:00—18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 王姨的方草地 保留所有权利</span>
+      <span>本站内容为品牌展示与社群信息整理</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" type="button" id="modalClose" aria-label="关闭">×</button>
+    <h3 id="modalTitle">投稿到王姨的方草地</h3>
+    <p style="color:var(--ink-soft);font-size:.94rem;">分享你的方草地养护记录或一次社区活动，我们会挑选整理后发布在草讯速递中。</p>
+    <form id="postForm" novalidate>
+      <div class="field">
+        <label for="postTitle">标题</label>
+        <input id="postTitle" type="text" placeholder="例如：我家阳台方草地的第一次修剪" required>
+      </div>
+      <div class="field">
+        <label for="postCity">所在城市</label>
+        <input id="postCity" type="text" placeholder="城市或站点名">
+      </div>
+      <div class="field">
+        <label for="postBody">内容</label>
+        <textarea id="postBody" placeholder="写下你的观察、做法或结果…" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交投稿</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+    if(e.target.tagName==='A'){
+      Array.prototype.forEach.call(navLinks.querySelectorAll('a'),function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  document.getElementById('newsGrid').addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    var save=e.target.closest('.save-btn');
+    var share=e.target.closest('.share-btn');
+    if(like){
+      var span=like.querySelector('span');
+      var base=parseInt(like.dataset.count,10);
+      if(like.classList.contains('liked')){
+        like.classList.remove('liked');
+        span.textContent=base;
+      }else{
+        like.classList.add('liked');
+        span.textContent=base+1;
+        showToast('已点赞，感谢支持');
+      }
+    }
+    if(save){
+      var on=save.classList.toggle('saved');
+      save.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    }
+    if(share){
+      var url=location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        showToast('当前环境不支持自动复制，请手动复制');
+      }
+    }
+  });
+
+  var newsGrid=document.getElementById('newsGrid');
+  var cards=Array.prototype.slice.call(newsGrid.querySelectorAll('.news-card'));
+  var emptyNote=document.getElementById('emptyNote');
+  var searchInput=document.getElementById('newsSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentTag='all', currentKey='';
+
+  function applyFilter(){
+    var key=currentKey.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var matchTag=currentTag==='all'||card.dataset.tag===currentTag;
+      var text=(card.dataset.text+' '+card.textContent).toLowerCase();
+      var matchKey=!key||text.indexOf(key)>-1;
+      var show=matchTag&&matchKey;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyNote.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentTag=chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',function(){
+    currentKey=searchInput.value;
+    applyFilter();
+    if(currentKey.trim()){showToast('已按“'+currentKey.trim()+'”筛选草讯');}
+  });
+  searchInput.addEventListener('input',function(){
+    currentKey=searchInput.value;
+    applyFilter();
+  });
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();searchBtn.click();}
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'),function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var joinForm=document.getElementById('joinForm');
+  joinForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('joinEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    document.getElementById('joinEmail').value='';
+    showToast('提交成功，手册将发送至你的邮箱');
+  });
+
+  var modalMask=document.getElementById('modalMask');
+  var modalClose=document.getElementById('modalClose');
+  function openModal(){
+    modalMask.classList.add('show');
+    document.getElementById('postTitle').focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  modalClose.addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  var postForm=document.getElementById('postForm');
+  postForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var t=document.getElementById('postTitle').value.trim();
+    var b=document.getElementById('postBody').value.trim();
+    if(!t||!b){showToast('请填写标题与内容后再提交');return;}
+    postForm.reset();
+    closeModal();
+    var inline=document.createElement('a');
+    inline.href='#news';
+    inline.className='btn btn-ghost';
+    inline.textContent='我要投稿';
+    inline.id='openPost';
+    inline.style.marginTop='1rem';
+    var faqSection=document.getElementById('faq');
+    if(!document.getElementById('openPost')){
+      faqSection.querySelector('.wrap').appendChild(inline);
+      inline.addEventListener('click',function(ev){ev.preventDefault();openModal();});
+    }
+    showToast('投稿已提交，感谢参与王姨的方草地');
+  });
+})();
+</script>
+</body>
+  </html>
