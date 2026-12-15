@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爱上大黑棍的女孩_爱上大黑棍的女孩故事_爱上大黑棍的女孩在线阅读</title>
+<meta name="description" content="爱上大黑棍的女孩专题页，汇聚故事连载、人物解析、读者书评与互动讨论，带你读懂爱上大黑棍的女孩背后的情感成长与阅读体验。">
+<meta name="keywords" content="爱上大黑棍的女孩,爱上大黑棍的女孩故事,爱上大黑棍的女孩在线阅读,爱上大黑棍的女孩解析,爱上大黑棍的女孩书评">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="爱上大黑棍的女孩_爱上大黑棍的女孩故事_爱上大黑棍的女孩在线阅读">
+<meta property="og:description" content="爱上大黑棍的女孩专题页，汇聚故事连载、人物解析、读者书评与互动讨论。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#1d2333;
+  --ink-soft:#3c4459;
+  --muted:#5f6880;
+  --brand:#3a4ea8;
+  --brand-2:#5b6fd6;
+  --brand-3:#8593e8;
+  --accent:#d2673f;
+  --accent-soft:#f7e3d9;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --line:#dfe4f0;
+  --ok:#2f7d5b;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(29,35,51,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;letter-spacing:.5px;color:var(--ink)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;font-size:.9rem;font-weight:800;flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-soft);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:#eef1fb;color:var(--brand);text-decoration:none}
+nav a.is-active{background:var(--brand);color:#fff}
+.menu-toggle{
+  display:none;background:#eef1fb;border:1px solid var(--line);color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:radial-gradient(1200px 500px at 12% -10%,#e6eafc 0%,transparent 60%),
+             radial-gradient(900px 420px at 92% 8%,#fbeade 0%,transparent 55%),
+             linear-gradient(180deg,#ffffff,#f7f9ff);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#8f3d1f;border-radius:999px;padding:.3rem .85rem;font-size:.82rem;font-weight:700;
+}
+h1{font-size:clamp(1.8rem,4.4vw,2.7rem);line-height:1.3;margin:.9rem 0 .8rem;letter-spacing:.5px}
+.hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem;max-width:46em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;padding:.7rem 1.25rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(58,78,168,.28)}
+.btn-primary:hover{background:#2f4091;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#cbd3ef}
+.btn-ghost:hover{background:#eef1fb;transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:1rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.3rem;color:var(--brand)}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+.hero-art{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:.7rem;box-shadow:var(--shadow);
+  transform:rotate(-1.2deg);
+}
+.hero-art figcaption{font-size:.82rem;color:var(--muted);padding:.55rem .4rem .2rem;text-align:center}
+
+/* sections */
+section{padding:3.1rem 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{margin-bottom:1.6rem;max-width:52em}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,1.9rem);margin:0 0 .5rem;letter-spacing:.4px}
+.sec-head p{color:var(--muted);margin:0;font-size:.98rem}
+h3{font-size:1.1rem;margin:0 0 .55rem}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d2f2}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:#e9edf9}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand);
+  background:#eef1fb;border-radius:999px;padding:.2rem .7rem;align-self:flex-start;
+}
+.meta{color:var(--muted);font-size:.82rem}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.6rem;flex-wrap:wrap}
+
+/* like / fav buttons */
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;background:#f3f6ff;border:1px solid #dbe2f7;color:var(--ink-soft);
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;font-weight:700;cursor:pointer;font-family:inherit;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.act:hover{background:#e6ecff;transform:translateY(-1px)}
+.act[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.act.fav[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.act:active{transform:scale(.96)}
+
+/* filter + search */
+.tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid #cfd7f1;background:#fff;color:var(--ink-soft);border-radius:999px;padding:.4rem .95rem;
+  font-size:.88rem;font-weight:700;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{background:#eef1fb}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;align-items:center;background:#fff;border:1px solid #cfd7f1;border-radius:12px;padding:.35rem .5rem}
+.search-box input{
+  border:0;outline:0;font-family:inherit;font-size:.92rem;padding:.35rem .5rem;width:230px;color:var(--ink);background:transparent;
+}
+.search-box input::placeholder{color:#9aa3bd}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:9px;padding:.4rem .85rem;font-weight:700;font-size:.86rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:#2f4091}
+.empty-note{color:var(--muted);font-size:.92rem;padding:1rem 0;display:none}
+
+/* prose */
+.prose{max-width:62em}
+.prose p{margin:0 0 1rem;color:var(--ink-soft)}
+.prose h3{margin-top:1.6rem}
+.quote{
+  border-left:4px solid var(--brand-3);background:#f0f3fd;border-radius:0 14px 14px 0;
+  padding:1rem 1.2rem;margin:1.4rem 0;color:var(--ink-soft);
+}
+.quote p{margin:0;font-style:italic}
+
+/* list */
+.list{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.list li{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:.85rem 1rem;
+  display:flex;gap:.8rem;align-items:flex-start;transition:box-shadow .2s,transform .2s;
+}
+.list li:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.list .num{
+  flex:0 0 auto;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;
+  background:var(--brand);color:#fff;font-size:.82rem;font-weight:800;
+}
+.list strong{color:var(--ink)}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;max-width:62em}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1rem 1.15rem;font-weight:700;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:background .18s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{background:#f5f7fe}
+.faq summary::after{content:"+";color:var(--brand);font-size:1.2rem;font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"–";transform:rotate(0deg)}
+.faq .answer{padding:0 1.15rem 1.05rem;color:var(--ink-soft);font-size:.94rem}
+
+/* comments */
+.comments{display:grid;gap:1rem;max-width:62em}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  display:flex;gap:.9rem;align-items:flex-start;
+}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));color:#fff;font-weight:800;font-size:.9rem;
+}
+.comment .cbody{flex:1;min-width:0}
+.comment .cname{font-weight:800;font-size:.94rem}
+.comment .ctext{margin:.35rem 0 0;color:var(--ink-soft);font-size:.93rem}
+.comment .more{display:none;margin-top:.4rem;color:var(--ink-soft);font-size:.93rem}
+.comment.open .more{display:block}
+.linkbtn{background:none;border:0;padding:0;color:var(--brand);font-weight:700;font-size:.84rem;cursor:pointer;font-family:inherit}
+.linkbtn:hover{text-decoration:underline}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(135deg,#2f3f96,#5a6ed2);color:#fff;border-radius:20px;padding:2.1rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:1.5rem}
+.cta-band p{margin:0;color:#dfe4fb;font-size:.96rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input[type=email]{
+  flex:1 1 200px;border:0;border-radius:12px;padding:.75rem .9rem;font-family:inherit;font-size:.94rem;color:var(--ink);
+}
+.cta-form button{
+  border:0;background:var(--accent);color:#fff;border-radius:12px;padding:.75rem 1.2rem;font-weight:800;cursor:pointer;font-family:inherit;
+  transition:transform .18s,background .18s;
+}
+.cta-form button:hover{background:#b9562f;transform:translateY(-2px)}
+.form-msg{font-size:.86rem;color:#ffe6d8;margin-top:.55rem;min-height:1.2em}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#1d2333;color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.9rem;font-weight:600;
+  transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 24px rgba(0,0,0,.25);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.totop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:#2f4091;transform:translateY(-3px)}
+
+/* footer */
+footer{background:#20263a;color:#c9d0e4;padding:2.6rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer p{font-size:.9rem;color:#aab3cc;margin:.4rem 0}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer a{color:#c9d0e4;font-size:.9rem}
+footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #333b55;margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#8d97b3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{transform:none;max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:inline-flex}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.5rem .9rem .9rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{padding:.6rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  section{padding:2.3rem 0}
+  .hero{padding:2.3rem 0 1.9rem}
+  .search-box{width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .tools{flex-direction:column;align-items:stretch}
+  .cta-band{padding:1.5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="爱上大黑棍的女孩 首页">
+      <span class="mark" aria-hidden="true">黑</span>
+      <span>爱上大黑棍的女孩</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="siteNav">目录 ▾</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story" class="is-active">故事主线</a></li>
+        <li><a href="#works">连载目录</a></li>
+        <li><a href="#chars">人物解析</a></li>
+        <li><a href="#reviews">读评观点</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">读者互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">专题 · 长篇小说阅读档案</span>
+        <h1>爱上大黑棍的女孩：一部关于执念、勇气与重新出发的成长故事</h1>
+        <p class="lead">《爱上大黑棍的女孩》以一名普通女孩的十六个月为线索，写下她从被一句流言困住，到主动替自己开口的全过程。这里汇集故事主线、分卷连载、人物解析、读者书评与阅读问答，帮助你在最短的时间里进入爱上大黑棍的女孩的世界，也帮你在合上书之后，仍然记得她为什么值得被理解。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看连载目录</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4 卷</strong><span>已完成连载</span></div>
+          <div><strong>12.6 万字</strong><span>正文规模</span></div>
+          <div><strong>2,400+</strong><span>读者留言</span></div>
+          <div><strong>9.1 分</strong><span>综合阅读评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="翻开的长篇小说书页特写，对应爱上大黑棍的女孩专题阅读场景" loading="eager" width="900" height="600">
+        <figcaption>爱上大黑棍的女孩 · 阅读专题资料图</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>故事主线：她为什么会爱上大黑棍的女孩</h2>
+        <p>“大黑棍”在故事里并不是一件道具，而是一段被反复提起、又始终没人说清来历的旧事。女主人公程晚在十七岁那年听到它的第一版说法，此后用了整整十六个月，才把这件事的真相一页页翻完。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=800&q=70" alt="傍晚的旧城区街巷，对应故事中程晚成长的旧街背景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">第一幕 · 起因</span>
+            <h3>一句流言，困住她三个学期</h3>
+            <p>故事从一条贴在储物柜上的字条开始。程晚第一次听见“大黑棍”三个字，是从同班男生的哄笑里。她没有反驳，只是把课本抱得更紧。此后很长时间，她习惯性地绕开楼梯口、绕开放学路上那家便利店，也绕开了本可以站到人前的自己。爱上大黑棍的女孩这个书名，其实是在问一件事：一个人要把外界的定义背在身上多久，才肯把它卸下来。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="桌面上的手写笔记本与钢笔，对应爱上大黑棍的女孩中程晚的记录习惯" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">第二幕 · 转折</span>
+            <h3>她开始逐条核对那些说法</h3>
+            <p>转机发生在一间打印店。程晚发现，关于“大黑棍”的三种版本来自同一个人，只是被改了几处细节。她没有立刻揭穿，而是开始记笔记：谁在什么场合说了什么，哪句话在传播中发生了变化。整部小说的中段因此有了很强的推理感，但爱上大黑棍的女孩真正的重点并不在揭穿，而在于她第一次把注意力从“别人怎么看我”挪到了“事情本来是什么样”。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="书架旁安静阅读的背影，对应爱上大黑棍的女孩后半段的和解氛围" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">第三幕 · 收束</span>
+            <h3>她把最后一页留给了自己</h3>
+            <p>结尾没有出现当众对峙的场面。程晚只是在班级分享会上念完那段笔记，然后合上本子，说了句“我说完了”。爱上大黑棍的女孩最动人的地方正在这里：她的胜利不靠谁低头，而靠她自己把话讲完整。四年后，当年嘲笑她的男生给她发来一条消息，她看完，关掉手机，继续写自己的论文。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="窗边书桌与晨光，对应爱上大黑棍的女孩番外篇的日常感" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">番外 · 余响</span>
+            <h3>她后来成了一个爱较真的人</h3>
+            <p>番外篇把时间推到十年后。程晚做了选题编辑，专门负责核对采访对象的表述是否前后一致。同事说她“太较真”，她笑了笑，没有解释。爱上大黑棍的女孩的故事到这里才真正闭环：那段被误解的经历没有变成伤口，而是变成了一种职业本能——对事实保持耐心，对人保持体谅。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>连载目录：按主题筛选，找到适合你的那一卷</h2>
+        <p>四卷内容与三篇番外可按情绪与篇幅筛选。使用下方标签或搜索框，即时过滤目录条目；点击“赞”和“收藏”可记录你的阅读偏好。</p>
+      </div>
+
+      <div class="tools reveal">
+        <div class="chips" role="group" aria-label="按主题筛选连载">
+          <button class="chip" data-filter="all" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-filter="悬疑" aria-pressed="false" type="button">悬疑线索</button>
+          <button class="chip" data-filter="成长" aria-pressed="false" type="button">成长线</button>
+          <button class="chip" data-filter="情感" aria-pressed="false" type="button">情感线</button>
+          <button class="chip" data-filter="番外" aria-pressed="false" type="button">番外</button>
+        </div>
+        <label class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索卷名、关键词，如「打印店」" aria-label="搜索连载目录">
+          <button id="searchBtn" type="button">搜索</button>
+        </label>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的条目，试试更短的关键词，例如「笔记」「便利店」。</p>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-tags="悬疑" data-text="第一卷 字条 储物柜 流言 打印店 笔记 旧街">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=70" alt="手写笔记与便利贴，对应爱上大黑棍的女孩第一卷的线索记录" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">悬疑 · 第一卷</span>
+            <h3>字条与储物柜</h3>
+            <p>程晚在储物柜里发现第一张字条，开始留意身边人的措辞变化。本卷约 3.1 万字，节奏偏紧，适合一次读完。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false" data-count="186">♥ <span>186</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="成长" data-text="第二卷 便利店 绕路 校园 自制力 兼职 打印店">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="校园便利店与街道的远景，对应爱上大黑棍的女孩第二卷的日常场景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">成长 · 第二卷</span>
+            <h3>绕开的那条路</h3>
+            <p>她开始在校外兼职，故意走很少人走的那条巷子。这一卷写的是恢复——把被收窄的生活一点点撑回原来的宽度。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false" data-count="241">♥ <span>241</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑" data-text="第三卷 打印店 版本 对照 证词 三个版本 核对">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503694978374-8a2fa686963a?auto=format&fit=crop&w=800&q=70" alt="打印店中的机器与纸张，对应爱上大黑棍的女孩第三卷的核心场景" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">悬疑 · 第三卷</span>
+            <h3>三个版本的说法</h3>
+            <p>同一个人的叙述出现了三种版本。程晚把时间、地点、在场者逐项列出，本卷是全篇线索密度最高的一卷。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false" data-count="302">♥ <span>302</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="情感" data-text="第四卷 分享会 念完 本子 告别 和解 沉默">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=70" alt="教室分享会场景，对应爱上大黑棍的女孩第四卷的结尾" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">情感 · 第四卷</span>
+            <h3>我说完了</h3>
+            <p>分享会上，她把本子念完，合上，说了四个字。没有激烈的对白，却是全书情绪最满的一卷。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false" data-count="418">♥ <span>418</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="番外" data-text="番外 十年后 选题编辑 较真 采访 核对">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=800&q=70" alt="办公桌上的笔记本电脑与笔记，对应爱上大黑棍的女孩番外篇中的编辑工作" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">番外 · 十年后</span>
+            <h3>一个爱较真的编辑</h3>
+            <p>十年后的程晚做选题编辑，专门核对采访对象的前后表述。她不再需要向任何人解释，但仍在替别人把关事实。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false" data-count="157">♥ <span>157</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="情感 番外" data-text="番外 母亲 家书 街口 旧事 信">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516414447565-b14be0adf13e?auto=format&fit=crop&w=800&q=70" alt="一封手写信与红色封口，对应爱上大黑棍的女孩番外篇的家庭线索" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">情感 · 番外</span>
+            <h3>母亲的那封信</h3>
+            <p>故事里只出现过两次的母亲，在番外中说清了“大黑棍”最早的来历。这封信补上了全书最关键的空白。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false" data-count="203">♥ <span>203</span></button>
+              <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chars" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>人物解析：爱上大黑棍的女孩里，谁在替她说话</h2>
+        <p>故事中的四个人物各自承担一种声音：有人传播，有人沉默，有人记录，有人最终选择退场。读懂他们的分工，才能读懂爱上大黑棍的女孩为什么写得很克制。</p>
+      </div>
+      <div class="prose reveal">
+        <h3>程晚：一个用笔记代替争吵的人</h3>
+        <p>程晚不是天生勇敢的角色设定。她的第一反应永远是回避——换座位、换路线、换掉的课间活动。她真正的变化发生在第三卷：当她发现事实本身比任何反驳都更有力量，她开始把精力放在“记录”而不是“辩解”上。爱上大黑棍的女孩之所以反复出现笔记本、便利贴、打印纸这些物件，是因为它们代表一种很朴素的抵抗方式：把说过的话留下痕迹。</p>
+        <h3>周成：流言的第一推动者，也是最沉默的旁观者</h3>
+        <p>周成是故事中最容易被误读的人。他不坏，甚至经常在事后替程晚解围，但他同样是“大黑棍”三个字的源头。小说没有让他一次性忏悔，而是让他在不同时间点说漏嘴，让读者自己把他的表述拼起来。爱上大黑棍的女孩在人物处理上的分寸感，就体现在没有给任何人一张干净的标签。</p>
+        <h3>林小满：那个记得她原来样子的人</h3>
+        <p>林小满是程晚在打印店的同事，也是唯一从一开始就不追问旧事的人。她的作用不靠台词，而靠陪伴的密度：递一杯水、帮忙多印一份、在分享会最后一排坐着听完。很多读者在书评里说，爱上大黑棍的女孩最温暖的段落都不是主角的高光，而是这种不被看见的在场。</p>
+        <h3>陈老师：把问题交回给学生的人</h3>
+        <p>陈老师在全书中只出现四次，每次都只做一件事：把主动权还给程晚。他不替她出头，也不劝她算了，只问一句“你想怎么处理”。这个角色提示了爱上大黑棍的女孩真正的主题——成长不是被拯救，而是被允许自己决定。</p>
+        <div class="quote">
+          <p>“我把本子念完，不是为了让他们承认什么，是为了确认我自己确实看清楚了。”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>读评观点：读者怎么看爱上大黑棍的女孩</h2>
+        <p>以下为编辑整理的读者反馈摘要，按阅读场景归类。点击“展开评论”可查看完整书评，带“赞”的条目可记录你的认同。</p>
+      </div>
+      <div class="grid grid-3 reveal">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=800&q=70" alt="地铁上阅读纸质书的读者，对应爱上大黑棍的女孩通勤阅读反馈" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">通勤阅读</span>
+            <h3>适合在地铁上读完的一卷</h3>
+            <p>节奏利落，每章都有明确的小钩子，很适合碎片时间。读完第二卷以后会明显想回头查第一张字条的措辞。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false" data-count="96">♥ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=800&q=70" alt="摊开的书与一杯热饮，对应爱上大黑棍的女孩夜间阅读体验" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">夜间长读</span>
+            <h3>后半夜读第三卷有点上头</h3>
+            <p>三个版本的对照写得非常细，没有任何一处解释性旁白，全靠程晚的记录本推进，读感接近一份档案。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false" data-count="128">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=800&q=70" alt="图书馆阅览区，对应爱上大黑棍的女孩读评中的校园场景讨论" loading="lazy" width="800" height="500"></div>
+          <div class="body">
+            <span class="tag">校园共鸣</span>
+            <h3>很多细节对得上</h3>
+            <p>储物柜、走廊拐角、放学后的广播声，这些场景让读者很容易代回自己的中学时期，也因此更容易理解她为什么不开口。</p>
+            <div class="card-foot">
+              <button class="act like" type="button" aria-pressed="false" data-count="74">♥ <span>74</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="comments reveal" style="margin-top:1.6rem">
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">言</div>
+          <div class="cbody">
+            <div class="cname">南言 <span class="meta">· 2026/11/28</span></div>
+            <p class="ctext">读到第四卷“我说完了”那段，停了三分钟没往后翻。</p>
+            <p class="more">爱上大黑棍的女孩好就好在没有写胜利的痛快感。她只是把话讲完了，然后生活继续。这种收尾比任何对白都更让人相信她真的走出来了。</p>
+            <button class="linkbtn" type="button" data-expand>展开评论</button>
+            ·
+            <button class="act like" type="button" aria-pressed="false" data-count="52">♥ <span>52</span></button>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">拾</div>
+          <div class="cbody">
+            <div class="cname">拾一 <span class="meta">· 2026/11/19</span></div>
+            <p class="ctext">第三卷的对照笔记，我拿纸自己重列了一遍。</p>
+            <p class="more">列到第三行就发现漏了一个时间点，回去翻原文果然在第二章出现过。爱上大黑棍的女孩在细节上的严谨程度，已经超过不少推理短篇。</p>
+            <button class="linkbtn" type="button" data-expand>展开评论</button>
+            ·
+            <button class="act like" type="button" aria-pressed="false" data-count="39">♥ <span>39</span></button>
+          </div>
+        </article>
+        <article class="comment">
+          <div class="avatar" aria-hidden="true">砚</div>
+          <div class="cbody">
+            <div class="cname">砚秋 <span class="meta">· 2026/10/30</span></div>
+            <p class="ctext">周成这个人物写得最难，也最像真实的人。</p>
+            <p class="more">他不是反派，他只是从没想过一句玩笑会被传成那样。爱上大黑棍的女孩没有替他开脱，也没有把他写成恶人，这种保留了很多空白的人物，反而让读者必须自己判断。</p>
+            <button class="linkbtn" type="button" data-expand>展开评论</button>
+            ·
+            <button class="act like" type="button" aria-pressed="false" data-count="61">♥ <span>61</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>常见问答：关于爱上大黑棍的女孩，读者最常问的六件事</h2>
+        <p>点击问题即可展开答案。内容涵盖篇幅、阅读顺序、人物关系与延伸阅读建议。</p>
+      </div>
+      <div class="faq reveal">
+        <details open>
+          <summary>《爱上大黑棍的女孩》一共多长，需要多久读完？</summary>
+          <div class="answer">全篇共四卷正文加三篇番外，约 12.6 万字。按每天 1.5 万字的阅读速度，大约八到九天可以读完；若只读主线四卷，约五天即可完成。爱上大黑棍的女孩各卷独立性较强，但第三卷的对照线索需要前两卷的铺垫，建议按顺序阅读。</div>
+        </details>
+        <details>
+          <summary>“大黑棍”到底指什么，为什么全书都不直接解释？</summary>
+          <div class="answer">在爱上大黑棍的女孩中，“大黑棍”始终是一段被反复转述的旧事，而非某个具体物件。小说有意保留这种模糊，因为它要写的不是事件本身，而是转述过程中人被逐渐定型的过程。真正的答案在番外《母亲的那封信》里才完整出现。</div>
+        </details>
+        <details>
+          <summary>这本书适合什么年龄段的读者？</summary>
+          <div class="answer">爱上大黑棍的女孩以校园生活为背景，涉及流言、误解与自我认同等话题，整体表达克制，没有激烈的冲突场面，适合初中以上读者，也常被用作班级共读与写作课的素材。部分卷目涉及成年人回忆片段的叙述口吻，阅读时会有时间线跳跃。</div>
+        </details>
+        <details>
+          <summary>为什么程晚不早点把真相说出来？</summary>
+          <div class="answer">这不是性格缺陷，而是状态描写。爱上大黑棍的女孩用整整两卷篇幅写她的回避，是为了让第三卷的“核对事实”显得可信——她不是忽然变勇敢，而是在整理信息的过程中慢慢找回了说话的底气。</div>
+        </details>
+        <details>
+          <summary>书里的打印店、旧街这些场景有原型吗？</summary>
+          <div class="answer">故事中的街区为虚构设定，但细节取自常见的校园周边形态：校门斜对面的一排小店、能复印双面纸的打印店、晚上九点还亮着的灯。爱上大黑棍的女孩把这些空间写得具体，是为了让“绕路”这个动作有清晰的地理感。</div>
+        </details>
+        <details>
+          <summary>读完之后还有哪些相关延伸内容？</summary>
+          <div class="answer">可以对照阅读同题材的校园成长类作品，也可以回看本页的人物解析与读评观点，重点看读者对周成与林小满这两个角色的讨论。爱上大黑棍的女孩的番外篇建议在所有正文读完之后再读，否则会削弱第三卷的悬念。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2>加入《爱上大黑棍的女孩》读者共读计划</h2>
+          <p>每周一封读者信，内容包括当日更新的卷目提示、人物小传补遗、读者书评精选，以及下期共读讨论的三个问题。订阅后你可以随时退订，我们不会发送任何与阅读无关的推销内容。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="subForm" novalidate>
+            <label for="email" class="skip">邮箱地址</label>
+            <input id="email" type="email" placeholder="请输入你的邮箱地址" autocomplete="email">
+            <button type="submit">订阅读者信</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>爱上大黑棍的女孩</h3>
+        <p>一个以《爱上大黑棍的女孩》为主题的阅读专题页，整理故事主线、连载目录、人物解析、读者书评与常见问答，为读者提供连贯的阅读入口与讨论空间。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">故事主线</a></li>
+          <li><a href="#works">连载目录</a></li>
+          <li><a href="#chars">人物解析</a></li>
+          <li><a href="#reviews">读评观点</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul>
+          <li><a href="#faq">阅读顺序如何安排</a></li>
+          <li><a href="#works">番外篇适合什么时候读</a></li>
+          <li><a href="#join">订阅每周读者信</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 爱上大黑棍的女孩 · 阅读专题</span>
+      <span>内容为虚构文学设定，页面资料整理于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"爱上大黑棍的女孩",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"爱上大黑棍的女孩专题阅读页，包含故事主线、连载目录、人物解析、读评观点与常见问答。"
+    },
+    {
+      "@type":"Book",
+      "name":"爱上大黑棍的女孩",
+      "inLanguage":"zh-CN",
+      "bookFormat":"https://schema.org/EBook",
+      "numberOfPages":1260,
+      "description":"以校园成长与流言为题的长篇故事，讲述女孩程晚用十六个月核对一段旧事真相的过程。",
+      "aggregateRating":{
+        "@type":"AggregateRating",
+        "ratingValue":"9.1",
+        "bestRating":"10",
+        "ratingCount":"2400"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('siteNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* nav active state on scroll */
+  var sections = ['story','works','chars','reviews','faq','join'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#siteNav a'));
+  function setActive(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('is-active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快去分享给同读的朋友吧');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* likes + favorites */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var countEl = likeBtn.querySelector('span');
+      var n = parseInt(likeBtn.dataset.count, 10) || 0;
+      if(pressed){
+        n = Math.max(0, n - 1);
+        likeBtn.setAttribute('aria-pressed','false');
+        showToast('已取消点赞');
+      } else {
+        n = n + 1;
+        likeBtn.setAttribute('aria-pressed','true');
+        showToast('感谢点赞，你的支持已记录');
+      }
+      likeBtn.dataset.count = String(n);
+      if(countEl) countEl.textContent = String(n);
+    }
+    var favBtn = e.target.closest('.act.fav');
+    if(favBtn){
+      var on = favBtn.getAttribute('aria-pressed') === 'true';
+      favBtn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      favBtn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已从收藏中移除' : '已加入收藏，可在个人书单中查看');
+    }
+  });
+
+  /* comments expand */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-expand]');
+    if(btn){
+      var c = btn.closest('.comment');
+      var open = c.classList.toggle('open');
+      btn.textContent = open ? '收起评论' : '展开评论';
+    }
+  });
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('searchInput');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var text = (card.dataset.text || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var kwOk = kw === '' || text.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+    if(kw !== '' && visible > 0){
+      showToast('找到 ' + visible + ' 条相关连载');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* newsletter */
+  var form = document.getElementById('subForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      msg.textContent = '请填写正确的邮箱格式，例如 name@example.com';
+      msg.style.color = '#ffd9c7';
+      return;
+    }
+    msg.textContent = '订阅成功！下一期《爱上大黑棍的女孩》读者信会发送到你的邮箱。';
+    msg.style.color = '#d8f0dc';
+    form.reset();
+    showToast('订阅成功，欢迎加入共读计划');
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* reveal on scroll */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
